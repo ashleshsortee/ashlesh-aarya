@@ -11,8 +11,8 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ashleshwedsaarya.vercel.app/k6r0maym/">
 <meta property="og:title" content="Ashlesh &amp; Aarya – Reception Invitation">
-<meta property="og:description" content="Sunday, 31 January 2027 · 7 pm onwards · Nagpur. Tap to open your invitation 💌">
-<meta property="og:image" content="https://ashleshwedsaarya.vercel.app/k6r0maym/preview.jpg?v=1">
+<meta property="og:description" content="Ashish &amp; Shital Sortee warmly invite you to the wedding reception of Ashlesh with Aarya · Sunday, 31 January 2027 · 7 pm onwards · Nagpur 💌">
+<meta property="og:image" content="https://ashleshwedsaarya.vercel.app/k6r0maym/preview.jpg?v=4">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -52,6 +52,7 @@ body{
 }
 body.locked{overflow:hidden; height:100%}
 html.env-open, html.env-open body{background:#EED6CB}
+html.env-open main{visibility:hidden}
 html.env-open body::after{display:none}
 body::after{
   content:""; position:fixed; inset:0; z-index:50; pointer-events:none; opacity:.06; mix-blend-mode:multiply;
@@ -335,6 +336,7 @@ textarea{min-height:4rem; resize:vertical}
 .gift-plain .kicker{margin-bottom:.6rem}
 .gift p.msg{font-family:"Cormorant Garamond",Georgia,serif; font-size:1.25rem; line-height:1.45; margin:0}
 footer{padding:3rem 0 4rem; text-align:center; font-family:"Cormorant Garamond",Georgia,serif; font-style:italic; font-size:1.5rem; color:var(--accent-text)}
+footer .wl{display:block; font-size:1rem; color:var(--muted); margin-bottom:.15rem}
 footer small{display:block; font-family:"Jost",system-ui,sans-serif; font-style:normal; font-size:.72rem; letter-spacing:.3em; text-transform:uppercase; color:var(--muted); margin-top:.4rem}
 
 /* photos */
@@ -369,6 +371,12 @@ main > section.event{padding:3rem 0}
 .scroll-hint{display:none !important}
 .count-frame{padding:2.4rem 1.5rem}
 .hero .lede{text-wrap:balance; max-width:22ch; margin-bottom:.6rem}
+.bless{margin:0; font-family:"Jost",sans-serif; font-size:.74rem; letter-spacing:.2em; white-space:nowrap; text-transform:uppercase; color:var(--muted)}
+.hero h1 .amp.with{font-size:.42em; font-style:italic; margin:.2em 0}
+.parent{margin:.7rem 0 0; font-family:"Cormorant Garamond",serif; font-style:italic; font-size:1.15rem; line-height:1.4; color:var(--ink)}
+.parent span{display:block; margin-top:.25rem; font-family:"Jost",sans-serif; font-style:normal; font-size:.7rem; letter-spacing:.26em; text-transform:uppercase; color:var(--muted)}
+.host{margin:.7rem 0 0; font-family:"Cormorant Garamond",serif; font-style:italic; font-size:1.7rem; line-height:1.2; color:var(--rose-ink)}
+.invites{margin:.6rem auto 0; max-width:24ch; text-wrap:balance; font-family:"Cormorant Garamond",serif; font-size:1.12rem; line-height:1.5; color:var(--ink)}
 .rkick{font-family:"Jost",sans-serif; font-size:.74rem; letter-spacing:.26em; text-transform:uppercase; color:var(--muted); margin:1rem 0 0}
 .hero .rule{margin:1.6rem auto 1.8rem}
 .rdate{display:grid; grid-template-columns:1fr auto 1fr; align-items:center; column-gap:1.1rem; max-width:19rem; margin:0 auto}
@@ -388,6 +396,9 @@ main > section.event{padding:3rem 0}
 .rvenue span{display:block; margin-top:.3rem; font-family:"Jost",sans-serif; font-style:normal; font-size:.72rem; letter-spacing:.28em; text-transform:uppercase; color:var(--muted)}
 .gift-plain .divider{margin-bottom:1rem}
 footer{padding:1.5rem 0 4rem}
+.e-card p{letter-spacing:.16em}
+.e-card p.dt{letter-spacing:.12em; font-size:.66rem}
+@media (max-width:360px){ .bless{font-size:.66rem; letter-spacing:.14em} .e-card{padding-top:4%; gap:.3rem} .e-card p.names{font-size:2rem} .e-card .cm{width:2.6rem; height:2.6rem; margin-bottom:.2rem} }
 </style>
 </head>
 <body class="locked">
@@ -412,7 +423,7 @@ footer{padding:1.5rem 0 4rem}
       <div class="e-back"></div>
       <div class="e-card">
         <span class="cm">A&amp;A</span>
-        <p>Together with their families</p>
+        <p class="dt">Wedding Reception</p>
         <p class="names">Ashlesh<i>&amp;</i>Aarya</p>
         <p class="dt">31 January 2027 · Nagpur</p>
       </div>
@@ -458,9 +469,11 @@ footer{padding:1.5rem 0 4rem}
   <section class="hero">
     <div class="wrap">
       <div class="mono rv" aria-hidden="true">A<i>&amp;</i>A</div>
-      <p class="together rv">Together with their families</p>
-      <h1 class="rv"><span>Ashlesh</span><span class="amp">&amp;</span><span>Aarya</span></h1>
-      <p class="rkick rv">invite you to their reception</p>
+      <p class="bless rv">With the blessings of our elders</p>
+      <p class="host rv">Ashish &amp; Shital Sortee</p>
+      <p class="invites rv">warmly invite you to the wedding reception of their beloved son</p>
+      <h1 class="rv"><span>Ashlesh</span><span class="amp with">with</span><span>Aarya</span></h1>
+      <p class="parent rv">Daughter of Manish &amp; Chetna Shah<span>Sambhajinagar</span></p>
       <div class="rule rv" aria-hidden="true"><svg width="14" height="14" viewBox="0 0 14 14"><path d="M7 1L13 7L7 13L1 7Z" fill="none" stroke="currentColor"/></svg></div>
       
       <div class="rdate rv">
@@ -480,8 +493,8 @@ footer{padding:1.5rem 0 4rem}
       <div class="count-frame rv">
         <svg class="fc a"><use href="#flourish"/></svg><svg class="fc b"><use href="#flourish"/></svg>
         <svg class="fc c"><use href="#flourish"/></svg><svg class="fc d"><use href="#flourish"/></svg>
-        <p class="kicker">Counting down to</p>
-        <h2>Forever</h2>
+        <p class="kicker">The celebration</p>
+        <h2>Begins in</h2>
         <div class="count" aria-live="off">
           <div><b id="cd-d">0</b><span>Days</span></div>
           <div><b id="cd-h">0</b><span>Hours</span></div>
@@ -492,7 +505,7 @@ footer{padding:1.5rem 0 4rem}
   </section>
 
   <!-- reception -->
-  <footer>Ashlesh &amp; Aarya<small>31 January 2027 · Nagpur</small></footer>
+  <footer>The Sortee Family<small>31 January 2027 · Nagpur</small></footer>
 </main>
 
 <script>
